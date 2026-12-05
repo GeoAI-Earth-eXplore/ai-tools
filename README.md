@@ -14,6 +14,7 @@ The goal of this repository is to make useful AI tools easier to discover and co
 - [Time Series and Forecasting](#time-series-and-forecasting)
 - [Model Interpretation and Explainability](#model-interpretation-and-explainability)
 - [Image Evaluation and Similarity](#image-evaluation-and-similarity)
+- [Large Language and Vision-Language Models](#large-language-and-vision-language-models)
 - [AI Platforms and Developer Tools](#ai-platforms-and-developer-tools)
 - [MLOps, CI/CD, and Workflow Automation](#mlops-cicd-and-workflow-automation)
 - [Model Deployment and Inference](#model-deployment-and-inference)
@@ -104,6 +105,14 @@ A useful distinction is that partial dependence primarily describes the shape of
 | Resource | Description | Organization | Focus | Access |
 |---|---|---|---|---|
 | [Image Similarity Measures](https://github.com/nekhtiari/image-similarity-measures) | Python implementations of image-quality and similarity metrics for comparing reconstructed, enhanced, or generated imagery. | Community project | Image evaluation | Open source |
+
+---
+
+## Large Language and Vision-Language Models
+
+| Resource | Description | Organization | Focus | Access |
+|---|---|---|---|---|
+| [Ministral 3 14B Reasoning 2512](https://huggingface.co/mistralai/Ministral-3-14B-Reasoning-2512) | Multimodal reasoning model with vision support, long-context reasoning, native function calling, structured JSON output, and edge-oriented deployment capabilities. | Mistral AI | Vision-language reasoning / agentic AI / local deployment | Apache 2.0 |
 
 ---
 
