@@ -15,6 +15,7 @@ The goal of this repository is to make useful AI tools easier to discover and co
 - [Model Interpretation and Explainability](#model-interpretation-and-explainability)
 - [Image Evaluation and Similarity](#image-evaluation-and-similarity)
 - [Large Language and Vision-Language Models](#large-language-and-vision-language-models)
+- [World Models and Physical AI](#world-models-and-physical-ai)
 - [AI Platforms and Developer Tools](#ai-platforms-and-developer-tools)
 - [MLOps, CI/CD, and Workflow Automation](#mlops-cicd-and-workflow-automation)
 - [Model Deployment and Inference](#model-deployment-and-inference)
@@ -116,6 +117,14 @@ A useful distinction is that partial dependence primarily describes the shape of
 
 ---
 
+## World Models and Physical AI
+
+| Resource | Description | Organization | Focus | Access |
+|---|---|---|---|---|
+| [NVIDIA Cosmos](https://github.com/nvidia/cosmos) | Open platform of world foundation models, datasets, and tools for physical AI applications including robotics, autonomous systems, smart infrastructure, and agriculture. | NVIDIA | World models / physical AI / multimodal reasoning | Open models / platform |
+
+---
+
 ## AI Platforms and Developer Tools
 
 | Resource | Description | Organization | Focus | Access |
@@ -123,6 +132,7 @@ A useful distinction is that partial dependence primarily describes the shape of
 | [Google AI for Developers](https://ai.google.dev/) | Developer platform providing access to Google AI models, APIs, SDKs, documentation, and development tools. | Google | AI development platform | Platform access |
 | [Nyckel](https://www.nyckel.com/) | Managed machine learning platform for building image, text, and classification workflows through APIs and hosted training tools. | Nyckel | Managed machine learning | Commercial / platform access |
 | [Cloudflare AI](https://developers.cloudflare.com/ai/) | AI development platform providing Workers AI, AI Gateway, Vectorize, AI Search, agent infrastructure, and related services for building and deploying AI applications. | Cloudflare | AI development / inference / deployment | Platform access |
+| [NVIDIA NeMo](https://www.nvidia.com/en-us/ai-data-science/products/nemo/) | End-to-end platform for building, customizing, evaluating, governing, and deploying generative AI models and agentic systems. | NVIDIA | Generative AI / agents / model customization / deployment | Platform access |
 
 ---
 
